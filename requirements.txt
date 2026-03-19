@@ -1,0 +1,11 @@
+faiss-cpu
+sentence-transformers
+numpy
+beautifulsoup4
+openai
+fastapi
+uvicorn
+python-telegram-bot==13.15
+aiogram
+langchain_text_splitters
+requests
